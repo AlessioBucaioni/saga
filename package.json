@@ -3,7 +3,7 @@
   "publisher": "efpiem",
   "displayName": "self-healing plugin",
   "description": "A vscode plugin for automatic runtime error fixing",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "license": "UNLICENSED",
   "author": "SAGA Team",
   "repository": {
