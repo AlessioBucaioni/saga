@@ -1,0 +1,18 @@
+{
+    "self-healing-plugin.executionCommands": {
+        "javascript": "node \"${file}\"",
+        "javascriptreact": "node \"${file}\"",
+        "typescript": "npx ts-node \"${file}\"",
+        "typescriptreact": "npx ts-node \"${file}\"",
+        "go": "go run \"${file}\"",
+        "java": "java \"${file}\"",
+        "ruby": "ruby \"${file}\"",
+        "php": "php \"${file}\"",
+        "lua": "lua \"${file}\"",
+        "perl": "perl \"${file}\"",
+        "r": "Rscript \"${file}\"",
+        "shellscript": "bash \"${file}\"",
+        "powershell": "pwsh -File \"${file}\""
+    },
+    "self-healing-plugin.defaultExecutionCommand": ""
+}

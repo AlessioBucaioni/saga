@@ -1,0 +1,3 @@
+{"id": 1, "type": "deposit", "amount": 500}
+{"id": 2, "type": "withdrawal", "amount": 200}
+{"id": 3, "type": "deposit", "amount": 300}

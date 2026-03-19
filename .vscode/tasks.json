@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "watch",
+      "type": "npm",
+      "script": "watch",
+      "isBackground": true,
+      "problemMatcher": ["$tsc-watch", "$esbuild-watch"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "watch:esbuild",
+      "type": "npm",
+      "script": "watch:esbuild",
+      "isBackground": true,
+      "problemMatcher": "$esbuild-watch",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    },
+    {
+      "label": "watch:tsc",
+      "type": "npm",
+      "script": "watch:tsc",
+      "isBackground": true,
+      "problemMatcher": "$tsc-watch",
+      "options": {
+        "cwd": "${workspaceFolder}"
+      }
+    }
+  ],
+  "problemMatchers": [
+    {
+      "name": "esbuild-watch",
+      "owner": "eslint",
+      "fileLocation": "autoDetect",
+      "pattern": [
+        { "regexp": "^✘ \\[ERROR\\] (.*)$", "message": 1 },
+        { "regexp": "^\\s+(.*):(\\d+):(\\d+):$", "file": 1, "line": 2, "column": 3 }
+      ],
+      "background": {
+        "activeOnStart": true,
+        "beginsPattern": "^\\[watch\\] build started",
+        "endsPattern": "^\\[watch\\] build finished"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+dist
+out
+node_modules
+.vscode
+coverage
+*.png
+*.jpg
+*.jpeg
+*.svg
